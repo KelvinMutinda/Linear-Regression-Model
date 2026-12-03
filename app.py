@@ -1,3 +1,5 @@
+import utils.clients
+import utils.http_session
 import utils.transport
 import utils.session
 medical_change_url='https://raw.githubusercontent.com/stedy/Machine-Learning-with-R-datasets/master/insurance.csv'
